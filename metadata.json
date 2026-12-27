@@ -1,0 +1,6 @@
+{
+  "name": "UV.ai",
+  "description": "Hindi, Hinglish, and English voice assistant powered by the Gemini Live API with animated characters, device actions, WhatsApp tools, wake word mode, and local memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">UV.ai</string>
+    <string name="accessibility_service_description">UV.ai uses Accessibility only right after your voice command to tap Send in WhatsApp, start a WhatsApp voice/video call, open the first non-ad YouTube video, or scroll the screen. It never acts on its own.</string>
+    <string name="wake_notification_channel_name">Wake Up Mode</string>
+    <string name="wake_notification_channel_desc">Keeps UV.ai listening locally for UV, Radha, or Keshvi</string>
+    <string name="wake_notification_title">UV.ai Wake Up Mode active</string>
+    <string name="wake_notification_text">Say \"UV\", \"Radha\", or \"Keshvi\" to start talking</string>
+    <string name="scheduled_channel_name">Scheduled WhatsApp Messages</string>
+    <string name="scheduled_channel_desc">Alerts when a scheduled WhatsApp message is ready to send</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_send_now">Open &amp; Send</string>
+    <string name="action_clear_chat">Clear chat</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_notifications">Notifications</string>
+    <string name="action_back">Back</string>
+    <string name="cd_orb">Voice assistant orb</string>
+    <string name="cd_mute">Toggle microphone mute</string>
+    <string name="cd_send_text">Send message</string>
+    <string name="cd_start_stop">Start or stop live voice session</string>
+</resources>
